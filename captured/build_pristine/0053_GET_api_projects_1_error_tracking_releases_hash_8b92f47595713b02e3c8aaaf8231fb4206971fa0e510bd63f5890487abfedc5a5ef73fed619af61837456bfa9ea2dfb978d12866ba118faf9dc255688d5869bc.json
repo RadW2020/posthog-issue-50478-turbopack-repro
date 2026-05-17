@@ -1,0 +1,19 @@
+{
+  "seq": "0053",
+  "ts": "2026-05-16T15:09:48.744Z",
+  "method": "GET",
+  "path": "/api/projects/1/error_tracking/releases/hash/8b92f47595713b02e3c8aaaf8231fb4206971fa0e510bd63f5890487abfedc5a5ef73fed619af61837456bfa9ea2dfb978d12866ba118faf9dc255688d5869bc",
+  "query": {},
+  "headers": {
+    "authorization": "Bearer phx_mock_personal_api_key_for_repro",
+    "content-type": "application/json",
+    "user-agent": "posthog-cli",
+    "accept": "*/*",
+    "host": "127.0.0.1:8000"
+  },
+  "content_length": 0,
+  "content_length_decoded": 0,
+  "parse": "json-parse-failed",
+  "body": "",
+  "body_encoded": true
+}

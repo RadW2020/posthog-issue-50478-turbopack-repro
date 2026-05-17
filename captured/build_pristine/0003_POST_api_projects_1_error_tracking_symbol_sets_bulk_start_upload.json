@@ -1,0 +1,263 @@
+{
+  "seq": "0003",
+  "ts": "2026-05-16T15:09:45.457Z",
+  "method": "POST",
+  "path": "/api/projects/1/error_tracking/symbol_sets/bulk_start_upload",
+  "query": {},
+  "headers": {
+    "authorization": "Bearer phx_mock_personal_api_key_for_repro",
+    "content-type": "application/json",
+    "user-agent": "posthog-cli",
+    "content-length": "12017",
+    "accept": "*/*",
+    "host": "127.0.0.1:8000"
+  },
+  "content_length": 12017,
+  "content_length_decoded": 12017,
+  "parse": "json",
+  "body": {
+    "symbol_sets": [
+      {
+        "chunk_id": "019e3156-1412-7463-904d-75bddbc4c5b6",
+        "release_id": "f45c2821-ce08-4d73-88c6-fd14ee6bf5f8",
+        "content_hash": "f4317633794c65026292ac80c13684d3e2fb7100ad63cfb393ae34cc0f6f1247febed68cbc350fdb6823edca176281b31768835bf83a0deec2e839f2a8b61dd9"
+      },
+      {
+        "chunk_id": "019e3156-1412-7463-904d-75c945f0dcde",
+        "release_id": "f45c2821-ce08-4d73-88c6-fd14ee6bf5f8",
+        "content_hash": "06d236b59f24214471439d1c4c530b517973550e1248e72bdc47bc89d38a60cda1f6ad8b20e0a10983a8f4ab40c2be37af9b148a2b7403dd53353dffb87f7f28"
+      },
+      {
+        "chunk_id": "019e3156-1412-7463-904d-75d8bbd22395",
+        "release_id": "f45c2821-ce08-4d73-88c6-fd14ee6bf5f8",
+        "content_hash": "ebeabf8fc6fb2fd4fbb16d121f2b7e64321a535a8bde0b99a69be128f4be17e5dd4ac4986bcf868a8bae353a9a4cfad0a63e45c6e979992a1c2a605473559132"
+      },
+      {
+        "chunk_id": "019e3156-1412-7463-904d-75e65a14d8ad",
+        "release_id": "f45c2821-ce08-4d73-88c6-fd14ee6bf5f8",
+        "content_hash": "a2693d83d5e93e074e2b047c50def188217293671f8a57eacc95a31459087759b513c31c424e16544c2b13aa1579d01625ee8422099a96cbe1bb34b647f2981c"
+      },
+      {
+        "chunk_id": "019e3156-1412-7463-904d-75f6daf613df",
+        "release_id": "f45c2821-ce08-4d73-88c6-fd14ee6bf5f8",
+        "content_hash": "6b98e3bf672745a289e29f8ee89aed80c848d12033de0432326841c3bd63cee1ce903510d6219e42b0bc5ef124c0f167cd72bbdd6ca8148b0eb064cd66e833cd"
+      },
+      {
+        "chunk_id": "019e3156-1413-7943-a932-ee069b04bc61",
+        "release_id": "f45c2821-ce08-4d73-88c6-fd14ee6bf5f8",
+        "content_hash": "22d952dabe9b7372e9e9497e13e1796c24423287f30dd10d3b17b07becc95de8c01a02ad59ebe74206511d842d9ae1e497ffce34925c794cdd6b35041a90dd00"
+      },
+      {
+        "chunk_id": "019e3156-1413-7943-a932-ee14a714f845",
+        "release_id": "f45c2821-ce08-4d73-88c6-fd14ee6bf5f8",
+        "content_hash": "446abbc23f2d6ec71f451a5623ba839b8745ee8af8b7fc865e08f9a0776d3801d77bb40d5ce57c1d7832708e7fdc0488eca7abd15de332acb8f33a00df3c1dc9"
+      },
+      {
+        "chunk_id": "019e3156-1413-7943-a932-ee2cd045a170",
+        "release_id": "f45c2821-ce08-4d73-88c6-fd14ee6bf5f8",
+        "content_hash": "85945625feee6d3d6c5273619fcad796314f6f1063aab097b048abd62a77a0910d82be8132086677bf871104482026ca30b6114f0da33ed57a80c31288bcac6a"
+      },
+      {
+        "chunk_id": "019e3156-1413-7943-a932-ee320bb10882",
+        "release_id": "f45c2821-ce08-4d73-88c6-fd14ee6bf5f8",
+        "content_hash": "84c20fffe58d1c7e6655cdfe3b5c1d58fc3aa72a66df579ecb935e9984d407fc39c64d9fdbf1d9484e4609c1c30e945d4539469dd669da2b6943161155a6d56c"
+      },
+      {
+        "chunk_id": "019e3156-1413-7943-a932-ee4f799aad6d",
+        "release_id": "f45c2821-ce08-4d73-88c6-fd14ee6bf5f8",
+        "content_hash": "4c88066d84a5ccc3b39ce216bb5990d7c874060a6901bd2f82987ad6d7e4a53e94a49607d3519742d3b8a5e3b512236288727b828bb380f4e44cb98da12ca7d8"
+      },
+      {
+        "chunk_id": "019e3156-1415-7b21-af48-c9f713f89dd7",
+        "release_id": "f45c2821-ce08-4d73-88c6-fd14ee6bf5f8",
+        "content_hash": "fa4c696bcdd00b60367eafb61f56a8deef08c5c164c743e7c8ee69d0588cc4c57bb5aab453b35821d2911299aeaf416832043deea56074a372397711a0e6f303"
+      },
+      {
+        "chunk_id": "019e3156-1418-70d3-a251-9ee399ffd6c7",
+        "release_id": "f45c2821-ce08-4d73-88c6-fd14ee6bf5f8",
+        "content_hash": "d810c8a868bb9c654d4719bd7bfc852d411460f2476b46ef2e3e52c0314c7041df8e5b491e1bf537d15164f4c27b83213a22deb12e52341e1ce65d7ed20d3956"
+      },
+      {
+        "chunk_id": "019e3156-1420-7e01-8bea-0bb324342775",
+        "release_id": "f45c2821-ce08-4d73-88c6-fd14ee6bf5f8",
+        "content_hash": "fff2559334a886cfbedc20071d16da2a70c9345dbfb44d3cd26238ff8daba383df6fc12afc032a74ef0b0296f7569c4fb086b9aecdba6877127976261ee49363"
+      },
+      {
+        "chunk_id": "019e3156-1420-7e01-8bea-0bc49952c135",
+        "release_id": "f45c2821-ce08-4d73-88c6-fd14ee6bf5f8",
+        "content_hash": "f2ad4b66fbfa9f06952c9e984d3ab12417e5e003a723928f3b6d823e059685ade8e290627010cf255f8bf7fa9587829c37ac53d262382911005900128755cede"
+      },
+      {
+        "chunk_id": "019e3156-1420-7e01-8bea-0bde26bd0a40",
+        "release_id": "f45c2821-ce08-4d73-88c6-fd14ee6bf5f8",
+        "content_hash": "910e3f5aed1be5c0afbeba628ac9e2dece4220783cda71ce8d9d5ce4173320d3494b36b5d7e01ec7d5f650294479015887cf99ac55772059c3f98d29736d57a4"
+      },
+      {
+        "chunk_id": "019e3156-1422-73d2-9f5d-9d770f44a6a6",
+        "release_id": "f45c2821-ce08-4d73-88c6-fd14ee6bf5f8",
+        "content_hash": "08f0f43798c3381f5176bb5502c91ebfa4a4448e21b7d35b404f992754ace8965c07c9461c607980a436d37ace62e2ef134eea3c3bf73182692544ddcdbcf0bc"
+      },
+      {
+        "chunk_id": "019e3156-1422-73d2-9f5d-9d820537765a",
+        "release_id": "f45c2821-ce08-4d73-88c6-fd14ee6bf5f8",
+        "content_hash": "00a69ec9f226320a2a09084259b8627def42b2628f06bd2f90fa929fb13d888a8565215fe5d6ac41e1da1d12cc11ec1feea8eb55786cdb291881fb2dc27e7588"
+      },
+      {
+        "chunk_id": "019e3156-1423-7e01-a779-152bd04b4450",
+        "release_id": "f45c2821-ce08-4d73-88c6-fd14ee6bf5f8",
+        "content_hash": "3980c578a67df20cd7746467815adb5f34f48a5ebf19cb428561d3e28e0005e3e5e2404db8e157822c5aeb90d6ebf84307244c28985ee4bd005e57aed9a6059a"
+      },
+      {
+        "chunk_id": "019e3156-1423-7e01-a779-153d78875c81",
+        "release_id": "f45c2821-ce08-4d73-88c6-fd14ee6bf5f8",
+        "content_hash": "65dc48efd6641d5ea21c7126e4e5ab83bb0e1053bfd3187dcc18bb15e84dcb7eaec1ff09c2e70f42621a3c448f38ca19db4790afcc103a1bc4bc9a93ddc7cdd0"
+      },
+      {
+        "chunk_id": "019e3156-1423-7e01-a779-1543fabae501",
+        "release_id": "f45c2821-ce08-4d73-88c6-fd14ee6bf5f8",
+        "content_hash": "f464947133b790c19af9a7761097bb9a5f616897ddabadefc78c055bc72d8fda23bc9623be31358d85cdaf1ea285de374e0ce307bd73c4087c6d4f9ef07bef2e"
+      },
+      {
+        "chunk_id": "019e3156-1423-7e01-a779-155df56a0b49",
+        "release_id": "f45c2821-ce08-4d73-88c6-fd14ee6bf5f8",
+        "content_hash": "85eae0e4e1464c5efbcbcc1a32c7a7529ba32941f06e5cf23c28ebc5a73693d2509a1f2e16c14af74001fc4d4598b99f1f8a10f0e19ec9d2de6df17beb0ab86d"
+      },
+      {
+        "chunk_id": "019e3156-1423-7e01-a779-156a6149f554",
+        "release_id": "f45c2821-ce08-4d73-88c6-fd14ee6bf5f8",
+        "content_hash": "dad52dc65644dcd807adf008eaa7bc5eef7670983d7d5310c9c8eb13f87f94ba64dbfe3376aaf45d5df9b82ecab4f1906c932a40e3716387bd063719a989b23c"
+      },
+      {
+        "chunk_id": "019e3156-1423-7e01-a779-1570f1d4f040",
+        "release_id": "f45c2821-ce08-4d73-88c6-fd14ee6bf5f8",
+        "content_hash": "4585d30c88b37a45f55d654963b957a1f7c2d84cd0a990581bd480665a0cccb2b6c85d846568b7a83ac8ee40fc026a6eb5d2f36ea68fef8d683dc88190be93ec"
+      },
+      {
+        "chunk_id": "019e3156-1423-7e01-a779-158b18216e1b",
+        "release_id": "f45c2821-ce08-4d73-88c6-fd14ee6bf5f8",
+        "content_hash": "6dadb14b44aacc0728618968b3b69e1a4cc061c446a56c0c9e0f4fa1e76c4ff42e6141f13f30bf36ad6b63a8574d1f8512cfe0294f1abc2d5e34b584b0ecc712"
+      },
+      {
+        "chunk_id": "019e3156-1424-7cd3-9e55-2704aa9bbea8",
+        "release_id": "f45c2821-ce08-4d73-88c6-fd14ee6bf5f8",
+        "content_hash": "b92e602c28aebed5f6b17f0c4ddcc9a39539581e9d0d9db7c0c8302e651c377c58f98a87b9ad20b71ab9653c9d73323624b5847d86e4a814de2ed788ca429874"
+      },
+      {
+        "chunk_id": "019e3156-1424-7cd3-9e55-27197ce77093",
+        "release_id": "f45c2821-ce08-4d73-88c6-fd14ee6bf5f8",
+        "content_hash": "4dedd342dd22e4a6385cc75a46c2c4056cf283c54b58254288acf427256ac4e03cc7351f1939d2027a80d161f437a672d763d2aae2b7254e789983bfddf4c7e6"
+      },
+      {
+        "chunk_id": "019e3156-1425-7e10-9457-93b8cbf0e271",
+        "release_id": "f45c2821-ce08-4d73-88c6-fd14ee6bf5f8",
+        "content_hash": "2a060294d062c095072023b0ca7d474a0bfd3e3a093da9566c125e803a2f6356397129edb62a937ed9cea6587a8e0dedbf0a4437d6d9c388a74e15123a559e5d"
+      },
+      {
+        "chunk_id": "019e3156-1425-7e10-9457-93ca19457e37",
+        "release_id": "f45c2821-ce08-4d73-88c6-fd14ee6bf5f8",
+        "content_hash": "cc74fb4278a467c8de50336a867bb0d257e3dd166f7f8e1d337a65fc3e1c8217a9ca80c95a10a603a2ee851ec6dfe331cb682564e16983a51dc1b8157555d55c"
+      },
+      {
+        "chunk_id": "019e3156-1425-7e10-9457-93da4b065704",
+        "release_id": "f45c2821-ce08-4d73-88c6-fd14ee6bf5f8",
+        "content_hash": "d6fd0c7694529d8588660a8fe0d75046d171167abb57a5a975b840eca14b05dda8491ce9060a221653bd4fabb6e8e4124d2f701c9cdbe0d53a0b4014e8aa1887"
+      },
+      {
+        "chunk_id": "019e3156-1425-7e10-9457-93ee738290b7",
+        "release_id": "f45c2821-ce08-4d73-88c6-fd14ee6bf5f8",
+        "content_hash": "fe866f7d05a06088d1d7bdcea219dcc5120c2f1cf44d45473c68875705a33ff64409fef8013473840e5b82115a2ecf38ff73a19154ee19154b725f465c50f1c1"
+      },
+      {
+        "chunk_id": "019e3156-1425-7e10-9457-93fffc186685",
+        "release_id": "f45c2821-ce08-4d73-88c6-fd14ee6bf5f8",
+        "content_hash": "9a174f077968ed9daba57d8f8dc7bd4beec48754ca143673215bd23f9b7b70c860d3b84d8767f2e3d4389624787a4aa6152d73c025fa009da391b941574eda5e"
+      },
+      {
+        "chunk_id": "019e3156-1425-7e10-9457-94059da797d0",
+        "release_id": "f45c2821-ce08-4d73-88c6-fd14ee6bf5f8",
+        "content_hash": "ab3d7c1427bfe6fd5c1b8933d8f377862b6e05b9cae2e3edd063aab556693632a719f021a991c7501c1a3039b7ead3a113094f3ecac25da4de23712f1e5fdcb4"
+      },
+      {
+        "chunk_id": "019e3156-1425-7e10-9457-941ba1ce8073",
+        "release_id": "f45c2821-ce08-4d73-88c6-fd14ee6bf5f8",
+        "content_hash": "bea638ad6e35298306c5ca7bfd29d4179db376b499cda4b72fa76466c92a2adaf6d2b63833f0911c39dfcbbbc208575478616bd5c4673420cb128b3a6a5fcab2"
+      },
+      {
+        "chunk_id": "019e3156-1425-7e10-9457-94249a36d1af",
+        "release_id": "f45c2821-ce08-4d73-88c6-fd14ee6bf5f8",
+        "content_hash": "f55afd4b038603391884bf40666f276298a94fd14e89f6057c53f62a93e12ab47273ccabc9f4127c33d31400c08b3be27afd59fe1aa6d1411e4f13d045e62d27"
+      },
+      {
+        "chunk_id": "019e3156-1428-7a03-ae2e-ef059cd1ca0a",
+        "release_id": "f45c2821-ce08-4d73-88c6-fd14ee6bf5f8",
+        "content_hash": "7ef646b9eb83901870b37e1fdb3182ba7e90b5646a390c8c91bf7883fb6a3e217421f41041036ae2c08b77bd03f15a44c40c60452bdb0b8ada4712bf2079ce0f"
+      },
+      {
+        "chunk_id": "019e3156-1429-7543-9224-9052cc39367a",
+        "release_id": "f45c2821-ce08-4d73-88c6-fd14ee6bf5f8",
+        "content_hash": "ff4e78bfe81d33def1eea590a03927827bcd09e44c10bdef73a6fa20daf364c4f67d8bc8a27550df93d80c24b7ef87041739a3a257522746e66ca369b23b42d0"
+      },
+      {
+        "chunk_id": "019e3156-1429-7543-9224-906c2c1e5b43",
+        "release_id": "f45c2821-ce08-4d73-88c6-fd14ee6bf5f8",
+        "content_hash": "b9eb675ee2d1b9158cbe222ccd25176d06cbac7d5233ca370ab397b527b071abb113aa511cb324c9736f5f16cc39083e6e43ee6330d987d1bfdb94b16fee2b56"
+      },
+      {
+        "chunk_id": "019e3156-142a-7673-b6c8-d4bbcb78e7a4",
+        "release_id": "f45c2821-ce08-4d73-88c6-fd14ee6bf5f8",
+        "content_hash": "e20086c3af93e40d123d9df1223585e09136c58142db6596fa3888ab999a65e15742e3dc72085079a3607253e1376ba722c64b22969a035839dd96cda07dfc75"
+      },
+      {
+        "chunk_id": "019e3156-142a-7673-b6c8-d4c68cecf995",
+        "release_id": "f45c2821-ce08-4d73-88c6-fd14ee6bf5f8",
+        "content_hash": "6c7edb489b745e4f2b86e03862971455095ce24db6181800b4e43e31c6e5891bc2b80e1e8241dd9113e1c558e48163116062b7cc73455faf23f00a2495d06626"
+      },
+      {
+        "chunk_id": "019e3156-142a-7673-b6c8-d4d5e6e21b43",
+        "release_id": "f45c2821-ce08-4d73-88c6-fd14ee6bf5f8",
+        "content_hash": "b76cec7753c980dfd06a05d0a3f5edbc60267d4189c4c51ad3034de5e095f9f88cfbf3edd05463d728838ad03ab07f31714e4e2d2c679fb7d1b56e53b77fec90"
+      },
+      {
+        "chunk_id": "019e3156-142b-7eb3-aed3-a61836fceb87",
+        "release_id": "f45c2821-ce08-4d73-88c6-fd14ee6bf5f8",
+        "content_hash": "4eb429ae4e1b3f599a1366445323dbbd4699f839f055847308f118e829e53523c756c2bac824818fcc7d606ab5d3a610586ed705f3e83f754bf1c5c09f2effde"
+      },
+      {
+        "chunk_id": "019e3156-142c-7321-9778-e01e131b224d",
+        "release_id": "f45c2821-ce08-4d73-88c6-fd14ee6bf5f8",
+        "content_hash": "7122af727e1ee375ad4c1d0bbe860bac70ab587fda5efa55ec71e6b0687dcbb2f2daf1a4664b1a1c1dc3e5b45d5275eee6067103bf5102607906dba76b5a433c"
+      },
+      {
+        "chunk_id": "019e3156-142f-7483-8426-01cac0fd59fc",
+        "release_id": "f45c2821-ce08-4d73-88c6-fd14ee6bf5f8",
+        "content_hash": "92cfaa17fd2f7434735a23839a672b69fd9f1d117759324c45c45c5e056fb3c4f544bc09be8c32d22038bf63c50f1e42581a1d4fe1902c2a8484103faffd941f"
+      },
+      {
+        "chunk_id": "019e3156-1436-7893-8d70-39717052f4e1",
+        "release_id": "f45c2821-ce08-4d73-88c6-fd14ee6bf5f8",
+        "content_hash": "7f5d47e09d64b46328091034de90b9f49b37edb500f6572d208075da4c279f4b7a6d0e2b5ae9de8e93528219716c978313c6ac0a1ade62d04fdeff93bc4ba76a"
+      },
+      {
+        "chunk_id": "019e3156-1436-7893-8d70-398bede29f0d",
+        "release_id": "f45c2821-ce08-4d73-88c6-fd14ee6bf5f8",
+        "content_hash": "0caadf8b2020fa8649375bc82d01000cdf87684ec4d171534ecaed84208919010d978c258d365d3aa201cdfcc72678749a3955fe7a18abe75c75f644c3de2f84"
+      },
+      {
+        "chunk_id": "019e3156-143e-7e23-a3ed-ad9b626fe6fd",
+        "release_id": "f45c2821-ce08-4d73-88c6-fd14ee6bf5f8",
+        "content_hash": "9d7f7314444fba11b1d32ffeaaa906ca71c39f21840ea6753e6ea069becbe4f038bd9d24e99616b6de427892ab76a7be0475b62b8c2d2ca55e9b5bec11345f05"
+      },
+      {
+        "chunk_id": "019e3156-143e-7e23-a3ed-adaeba7138e6",
+        "release_id": "f45c2821-ce08-4d73-88c6-fd14ee6bf5f8",
+        "content_hash": "e11a88d3c4a67f9f4c29dff6910255eb1bea545ecbb351c8ba95f2bd78c3083e7a354e1ed36c5e3fbc520c2e3402a0b1cd1b20fc07de1f42741d8061069a6563"
+      },
+      {
+        "chunk_id": "019e3156-143e-7e23-a3ed-adb7b0eae3c5",
+        "release_id": "f45c2821-ce08-4d73-88c6-fd14ee6bf5f8",
+        "content_hash": "eac457c750615ab5d37beefe22bb785dd2ab65b1ad118facc77a1a19bcf4d841520150bfdf3f88c43b8fd1d803721cbf94c6a57b88477b59cd7154cd49531f74"
+      }
+    ]
+  },
+  "body_encoded": false
+}

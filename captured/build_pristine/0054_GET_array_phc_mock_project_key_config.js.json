@@ -1,0 +1,27 @@
+{
+  "seq": "0054",
+  "ts": "2026-05-16T15:09:39.468Z",
+  "method": "GET",
+  "path": "/array/phc_mock_project_key/config.js",
+  "query": {},
+  "headers": {
+    "host": "127.0.0.1:8000",
+    "connection": "keep-alive",
+    "origin": "http://127.0.0.1:3000",
+    "sec-ch-ua-platform": "\"macOS\"",
+    "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/148.0.7778.96 Safari/537.36",
+    "sec-ch-ua": "\"Chromium\";v=\"148\", \"HeadlessChrome\";v=\"148\", \"Not/A)Brand\";v=\"99\"",
+    "sec-ch-ua-mobile": "?0",
+    "accept": "*/*",
+    "sec-fetch-site": "same-site",
+    "sec-fetch-mode": "cors",
+    "sec-fetch-dest": "script",
+    "referer": "http://127.0.0.1:3000/",
+    "accept-encoding": "gzip, deflate, br, zstd"
+  },
+  "content_length": 0,
+  "content_length_decoded": 0,
+  "parse": "binary",
+  "body": "",
+  "body_encoded": true
+}

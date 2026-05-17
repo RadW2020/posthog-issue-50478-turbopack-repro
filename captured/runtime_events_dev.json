@@ -1,0 +1,482 @@
+[
+  {
+    "uuid": "019e3152-f2e3-7672-8565-8865b6ab93ba",
+    "event": "repro_click",
+    "properties": {
+      "$os": "Mac OS X",
+      "$os_version": "10.15.7",
+      "$browser": "Chrome",
+      "$device_type": "Desktop",
+      "$timezone": "Europe/Madrid",
+      "$timezone_offset": -120,
+      "$current_url": "http://127.0.0.1:3000/throw",
+      "$host": "127.0.0.1:3000",
+      "$pathname": "/throw",
+      "$raw_user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/148.0.7778.96 Safari/537.36",
+      "$browser_version": 148,
+      "$browser_language": "en-US",
+      "$browser_language_prefix": "en",
+      "$screen_height": 720,
+      "$screen_width": 1280,
+      "$viewport_height": 720,
+      "$viewport_width": 1280,
+      "$lib": "web",
+      "$lib_version": "1.373.5",
+      "$insert_id": "8im8q697wo8we0z5",
+      "$time": 1778943980.261,
+      "$initialization_time": "2026-05-16T15:06:18.934Z",
+      "$configured_session_timeout_ms": 1800000,
+      "distinct_id": "019e3152-edbb-71e6-adce-db162cd4539f",
+      "$device_id": "019e3152-edbb-71e6-adce-db162cd4539f",
+      "$autocapture_disabled_server_side": false,
+      "$active_feature_flags": [],
+      "$feature_flag_payloads": {},
+      "$sdk_debug_extensions_init_method": "synchronous",
+      "$sdk_debug_extensions_init_time_ms": 1,
+      "$referrer": "$direct",
+      "$referring_domain": "$direct",
+      "count": 0,
+      "token": "phc_repro_mock_key",
+      "$config_defaults": "unset",
+      "$session_id": "019e3152-f2e5-75c5-bef9-631e9fab4f72",
+      "$window_id": "019e3152-f2e5-75c5-bef9-631fbfd66b78",
+      "$session_entry_referrer": "$direct",
+      "$session_entry_referring_domain": "$direct",
+      "$session_entry_url": "http://127.0.0.1:3000/throw",
+      "$session_entry_host": "127.0.0.1:3000",
+      "$session_entry_pathname": "/throw",
+      "$recording_status": "disabled",
+      "$sdk_debug_retry_queue_size": 0,
+      "$lib_custom_api_host": "http://127.0.0.1:8000",
+      "$browser_type": "bot",
+      "$is_identified": false,
+      "$process_person_profile": false,
+      "$lib_rate_limit_remaining_tokens": 99
+    },
+    "timestamp": "2026-05-16T15:06:20.259Z"
+  },
+  {
+    "uuid": "019e3152-f2e3-7672-8565-8865b6ab93ba",
+    "event": "repro_click",
+    "properties": {
+      "$os": "Mac OS X",
+      "$os_version": "10.15.7",
+      "$browser": "Chrome",
+      "$device_type": "Desktop",
+      "$timezone": "Europe/Madrid",
+      "$timezone_offset": -120,
+      "$current_url": "http://127.0.0.1:3000/throw",
+      "$host": "127.0.0.1:3000",
+      "$pathname": "/throw",
+      "$raw_user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/148.0.7778.96 Safari/537.36",
+      "$browser_version": 148,
+      "$browser_language": "en-US",
+      "$browser_language_prefix": "en",
+      "$screen_height": 720,
+      "$screen_width": 1280,
+      "$viewport_height": 720,
+      "$viewport_width": 1280,
+      "$lib": "web",
+      "$lib_version": "1.373.5",
+      "$insert_id": "8im8q697wo8we0z5",
+      "$time": 1778943980.261,
+      "$initialization_time": "2026-05-16T15:06:18.934Z",
+      "$configured_session_timeout_ms": 1800000,
+      "distinct_id": "019e3152-edbb-71e6-adce-db162cd4539f",
+      "$device_id": "019e3152-edbb-71e6-adce-db162cd4539f",
+      "$autocapture_disabled_server_side": false,
+      "$active_feature_flags": [],
+      "$feature_flag_payloads": {},
+      "$sdk_debug_extensions_init_method": "synchronous",
+      "$sdk_debug_extensions_init_time_ms": 1,
+      "$referrer": "$direct",
+      "$referring_domain": "$direct",
+      "count": 0,
+      "token": "phc_repro_mock_key",
+      "$config_defaults": "unset",
+      "$session_id": "019e3152-f2e5-75c5-bef9-631e9fab4f72",
+      "$window_id": "019e3152-f2e5-75c5-bef9-631fbfd66b78",
+      "$session_entry_referrer": "$direct",
+      "$session_entry_referring_domain": "$direct",
+      "$session_entry_url": "http://127.0.0.1:3000/throw",
+      "$session_entry_host": "127.0.0.1:3000",
+      "$session_entry_pathname": "/throw",
+      "$recording_status": "disabled",
+      "$sdk_debug_retry_queue_size": 0,
+      "$lib_custom_api_host": "http://127.0.0.1:8000",
+      "$browser_type": "bot",
+      "$is_identified": false,
+      "$process_person_profile": false,
+      "$lib_rate_limit_remaining_tokens": 99
+    },
+    "timestamp": "2026-05-16T15:06:20.259Z"
+  },
+  {
+    "uuid": "019e3152-f2e8-7729-9fe1-d87a6df916e2",
+    "event": "$exception",
+    "properties": {
+      "$os": "Mac OS X",
+      "$os_version": "10.15.7",
+      "$browser": "Chrome",
+      "$device_type": "Desktop",
+      "$timezone": "Europe/Madrid",
+      "$timezone_offset": -120,
+      "$current_url": "http://127.0.0.1:3000/throw",
+      "$host": "127.0.0.1:3000",
+      "$pathname": "/throw",
+      "$raw_user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/148.0.7778.96 Safari/537.36",
+      "$browser_version": 148,
+      "$browser_language": "en-US",
+      "$browser_language_prefix": "en",
+      "$screen_height": 720,
+      "$screen_width": 1280,
+      "$viewport_height": 720,
+      "$viewport_width": 1280,
+      "$lib": "web",
+      "$lib_version": "1.373.5",
+      "$insert_id": "8ie064mdr2dqsxqm",
+      "$time": 1778943980.264,
+      "$initialization_time": "2026-05-16T15:06:18.934Z",
+      "$configured_session_timeout_ms": 1800000,
+      "distinct_id": "019e3152-edbb-71e6-adce-db162cd4539f",
+      "$device_id": "019e3152-edbb-71e6-adce-db162cd4539f",
+      "$autocapture_disabled_server_side": false,
+      "$active_feature_flags": [],
+      "$feature_flag_payloads": {},
+      "$sdk_debug_extensions_init_method": "synchronous",
+      "$sdk_debug_extensions_init_time_ms": 1,
+      "$referrer": "$direct",
+      "$referring_domain": "$direct",
+      "$exception_list": [
+        {
+          "type": "Error",
+          "value": "issue-50478-repro: synthetic error at x=-2",
+          "mechanism": {
+            "type": "generic",
+            "handled": true,
+            "synthetic": false
+          },
+          "stacktrace": {
+            "type": "raw",
+            "frames": [
+              {
+                "platform": "web:javascript",
+                "filename": "http://127.0.0.1:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_1e674e59._.js",
+                "function": "dispatchDiscreteEvent",
+                "in_app": true,
+                "lineno": 12917,
+                "colno": 64
+              },
+              {
+                "platform": "web:javascript",
+                "filename": "http://127.0.0.1:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_1e674e59._.js",
+                "function": "dispatchEvent",
+                "in_app": true,
+                "lineno": 12935,
+                "colno": 37
+              },
+              {
+                "platform": "web:javascript",
+                "filename": "http://127.0.0.1:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_1e674e59._.js",
+                "function": "dispatchEventForPluginEventSystem",
+                "in_app": true,
+                "lineno": 10416,
+                "colno": 9
+              },
+              {
+                "platform": "web:javascript",
+                "filename": "http://127.0.0.1:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_1e674e59._.js",
+                "function": "batchedUpdates$1",
+                "in_app": true,
+                "lineno": 2253,
+                "colno": 44
+              },
+              {
+                "platform": "web:javascript",
+                "filename": "http://127.0.0.1:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_1e674e59._.js",
+                "function": "?",
+                "in_app": true,
+                "lineno": 10615,
+                "colno": 13
+              },
+              {
+                "platform": "web:javascript",
+                "filename": "http://127.0.0.1:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_1e674e59._.js",
+                "function": "processDispatchQueue",
+                "in_app": true,
+                "lineno": 10340,
+                "colno": 41
+              },
+              {
+                "platform": "web:javascript",
+                "filename": "http://127.0.0.1:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_1e674e59._.js",
+                "function": "runWithFiberInDEV",
+                "in_app": true,
+                "lineno": 965,
+                "colno": 74
+              },
+              {
+                "platform": "web:javascript",
+                "filename": "http://127.0.0.1:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_1e674e59._.js",
+                "function": "executeDispatch",
+                "in_app": true,
+                "lineno": 10314,
+                "colno": 13
+              },
+              {
+                "platform": "web:javascript",
+                "filename": "http://127.0.0.1:3000/_next/static/chunks/app_throw_page_tsx_76d51655._.js",
+                "function": "onClick",
+                "in_app": true,
+                "lineno": 37,
+                "colno": 13
+              },
+              {
+                "platform": "web:javascript",
+                "filename": "http://127.0.0.1:3000/_next/static/chunks/app_throw_page_tsx_76d51655._.js",
+                "function": "deeplyNested",
+                "in_app": true,
+                "lineno": 21,
+                "colno": 12
+              },
+              {
+                "platform": "web:javascript",
+                "filename": "http://127.0.0.1:3000/_next/static/chunks/app_throw_page_tsx_76d51655._.js",
+                "function": "deeperStill",
+                "in_app": true,
+                "lineno": 24,
+                "colno": 12
+              },
+              {
+                "platform": "web:javascript",
+                "filename": "http://127.0.0.1:3000/_next/static/chunks/app_throw_page_tsx_76d51655._.js",
+                "function": "deeplyNested",
+                "in_app": true,
+                "lineno": 21,
+                "colno": 12
+              },
+              {
+                "platform": "web:javascript",
+                "filename": "http://127.0.0.1:3000/_next/static/chunks/app_throw_page_tsx_76d51655._.js",
+                "function": "deeperStill",
+                "in_app": true,
+                "lineno": 24,
+                "colno": 12
+              },
+              {
+                "platform": "web:javascript",
+                "filename": "http://127.0.0.1:3000/_next/static/chunks/app_throw_page_tsx_76d51655._.js",
+                "function": "deeplyNested",
+                "in_app": true,
+                "lineno": 19,
+                "colno": 15
+              }
+            ]
+          }
+        }
+      ],
+      "$exception_level": "error",
+      "token": "phc_repro_mock_key",
+      "$config_defaults": "unset",
+      "$session_id": "019e3152-f2e5-75c5-bef9-631e9fab4f72",
+      "$window_id": "019e3152-f2e5-75c5-bef9-631fbfd66b78",
+      "$session_entry_referrer": "$direct",
+      "$session_entry_referring_domain": "$direct",
+      "$session_entry_url": "http://127.0.0.1:3000/throw",
+      "$session_entry_host": "127.0.0.1:3000",
+      "$session_entry_pathname": "/throw",
+      "$recording_status": "disabled",
+      "$sdk_debug_retry_queue_size": 0,
+      "$lib_custom_api_host": "http://127.0.0.1:8000",
+      "$browser_type": "bot",
+      "$is_identified": false,
+      "$process_person_profile": false,
+      "$lib_rate_limit_remaining_tokens": 98.05
+    },
+    "timestamp": "2026-05-16T15:06:20.264Z"
+  },
+  {
+    "uuid": "019e3152-f2e8-7729-9fe1-d87a6df916e2",
+    "event": "$exception",
+    "properties": {
+      "$os": "Mac OS X",
+      "$os_version": "10.15.7",
+      "$browser": "Chrome",
+      "$device_type": "Desktop",
+      "$timezone": "Europe/Madrid",
+      "$timezone_offset": -120,
+      "$current_url": "http://127.0.0.1:3000/throw",
+      "$host": "127.0.0.1:3000",
+      "$pathname": "/throw",
+      "$raw_user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/148.0.7778.96 Safari/537.36",
+      "$browser_version": 148,
+      "$browser_language": "en-US",
+      "$browser_language_prefix": "en",
+      "$screen_height": 720,
+      "$screen_width": 1280,
+      "$viewport_height": 720,
+      "$viewport_width": 1280,
+      "$lib": "web",
+      "$lib_version": "1.373.5",
+      "$insert_id": "8ie064mdr2dqsxqm",
+      "$time": 1778943980.264,
+      "$initialization_time": "2026-05-16T15:06:18.934Z",
+      "$configured_session_timeout_ms": 1800000,
+      "distinct_id": "019e3152-edbb-71e6-adce-db162cd4539f",
+      "$device_id": "019e3152-edbb-71e6-adce-db162cd4539f",
+      "$autocapture_disabled_server_side": false,
+      "$active_feature_flags": [],
+      "$feature_flag_payloads": {},
+      "$sdk_debug_extensions_init_method": "synchronous",
+      "$sdk_debug_extensions_init_time_ms": 1,
+      "$referrer": "$direct",
+      "$referring_domain": "$direct",
+      "$exception_list": [
+        {
+          "type": "Error",
+          "value": "issue-50478-repro: synthetic error at x=-2",
+          "mechanism": {
+            "type": "generic",
+            "handled": true,
+            "synthetic": false
+          },
+          "stacktrace": {
+            "type": "raw",
+            "frames": [
+              {
+                "platform": "web:javascript",
+                "filename": "http://127.0.0.1:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_1e674e59._.js",
+                "function": "dispatchDiscreteEvent",
+                "in_app": true,
+                "lineno": 12917,
+                "colno": 64
+              },
+              {
+                "platform": "web:javascript",
+                "filename": "http://127.0.0.1:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_1e674e59._.js",
+                "function": "dispatchEvent",
+                "in_app": true,
+                "lineno": 12935,
+                "colno": 37
+              },
+              {
+                "platform": "web:javascript",
+                "filename": "http://127.0.0.1:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_1e674e59._.js",
+                "function": "dispatchEventForPluginEventSystem",
+                "in_app": true,
+                "lineno": 10416,
+                "colno": 9
+              },
+              {
+                "platform": "web:javascript",
+                "filename": "http://127.0.0.1:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_1e674e59._.js",
+                "function": "batchedUpdates$1",
+                "in_app": true,
+                "lineno": 2253,
+                "colno": 44
+              },
+              {
+                "platform": "web:javascript",
+                "filename": "http://127.0.0.1:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_1e674e59._.js",
+                "function": "?",
+                "in_app": true,
+                "lineno": 10615,
+                "colno": 13
+              },
+              {
+                "platform": "web:javascript",
+                "filename": "http://127.0.0.1:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_1e674e59._.js",
+                "function": "processDispatchQueue",
+                "in_app": true,
+                "lineno": 10340,
+                "colno": 41
+              },
+              {
+                "platform": "web:javascript",
+                "filename": "http://127.0.0.1:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_1e674e59._.js",
+                "function": "runWithFiberInDEV",
+                "in_app": true,
+                "lineno": 965,
+                "colno": 74
+              },
+              {
+                "platform": "web:javascript",
+                "filename": "http://127.0.0.1:3000/_next/static/chunks/node_modules_next_dist_compiled_react-dom_1e674e59._.js",
+                "function": "executeDispatch",
+                "in_app": true,
+                "lineno": 10314,
+                "colno": 13
+              },
+              {
+                "platform": "web:javascript",
+                "filename": "http://127.0.0.1:3000/_next/static/chunks/app_throw_page_tsx_76d51655._.js",
+                "function": "onClick",
+                "in_app": true,
+                "lineno": 37,
+                "colno": 13
+              },
+              {
+                "platform": "web:javascript",
+                "filename": "http://127.0.0.1:3000/_next/static/chunks/app_throw_page_tsx_76d51655._.js",
+                "function": "deeplyNested",
+                "in_app": true,
+                "lineno": 21,
+                "colno": 12
+              },
+              {
+                "platform": "web:javascript",
+                "filename": "http://127.0.0.1:3000/_next/static/chunks/app_throw_page_tsx_76d51655._.js",
+                "function": "deeperStill",
+                "in_app": true,
+                "lineno": 24,
+                "colno": 12
+              },
+              {
+                "platform": "web:javascript",
+                "filename": "http://127.0.0.1:3000/_next/static/chunks/app_throw_page_tsx_76d51655._.js",
+                "function": "deeplyNested",
+                "in_app": true,
+                "lineno": 21,
+                "colno": 12
+              },
+              {
+                "platform": "web:javascript",
+                "filename": "http://127.0.0.1:3000/_next/static/chunks/app_throw_page_tsx_76d51655._.js",
+                "function": "deeperStill",
+                "in_app": true,
+                "lineno": 24,
+                "colno": 12
+              },
+              {
+                "platform": "web:javascript",
+                "filename": "http://127.0.0.1:3000/_next/static/chunks/app_throw_page_tsx_76d51655._.js",
+                "function": "deeplyNested",
+                "in_app": true,
+                "lineno": 19,
+                "colno": 15
+              }
+            ]
+          }
+        }
+      ],
+      "$exception_level": "error",
+      "token": "phc_repro_mock_key",
+      "$config_defaults": "unset",
+      "$session_id": "019e3152-f2e5-75c5-bef9-631e9fab4f72",
+      "$window_id": "019e3152-f2e5-75c5-bef9-631fbfd66b78",
+      "$session_entry_referrer": "$direct",
+      "$session_entry_referring_domain": "$direct",
+      "$session_entry_url": "http://127.0.0.1:3000/throw",
+      "$session_entry_host": "127.0.0.1:3000",
+      "$session_entry_pathname": "/throw",
+      "$recording_status": "disabled",
+      "$sdk_debug_retry_queue_size": 0,
+      "$lib_custom_api_host": "http://127.0.0.1:8000",
+      "$browser_type": "bot",
+      "$is_identified": false,
+      "$process_person_profile": false,
+      "$lib_rate_limit_remaining_tokens": 98.05
+    },
+    "timestamp": "2026-05-16T15:06:20.264Z"
+  }
+]

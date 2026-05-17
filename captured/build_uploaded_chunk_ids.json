@@ -1,0 +1,246 @@
+{
+  "note": "extracted from build/0003_POST_..._bulk_start_upload.json so it is easy to cross-reference against runtime_frame_prod.json#chunk_id",
+  "count": 48,
+  "uploaded": [
+    {
+      "chunk_id": "019e3157-4170-7902-8cd8-2a77432ee0b0",
+      "release_id": "c0786220-3209-452f-bf42-a20bfbe3e4e8",
+      "content_hash": "92ea43447afb1133..."
+    },
+    {
+      "chunk_id": "019e3157-4171-7a42-ae2d-95a547b5cd23",
+      "release_id": "c0786220-3209-452f-bf42-a20bfbe3e4e8",
+      "content_hash": "33e125db7f72e9ed..."
+    },
+    {
+      "chunk_id": "019e3157-4171-7a42-ae2d-95b9e5fbe4f5",
+      "release_id": "c0786220-3209-452f-bf42-a20bfbe3e4e8",
+      "content_hash": "6af1e43f5e2b3981..."
+    },
+    {
+      "chunk_id": "019e3157-4171-7a42-ae2d-95cf29fd3f2a",
+      "release_id": "c0786220-3209-452f-bf42-a20bfbe3e4e8",
+      "content_hash": "6c671531018c185c..."
+    },
+    {
+      "chunk_id": "019e3157-4171-7a42-ae2d-95d0b18ab739",
+      "release_id": "c0786220-3209-452f-bf42-a20bfbe3e4e8",
+      "content_hash": "479877bd07e30fd1..."
+    },
+    {
+      "chunk_id": "019e3157-4171-7a42-ae2d-95e5e60ba22c",
+      "release_id": "c0786220-3209-452f-bf42-a20bfbe3e4e8",
+      "content_hash": "85440f6cc07d381e..."
+    },
+    {
+      "chunk_id": "019e3157-4171-7a42-ae2d-95f5d43ca2de",
+      "release_id": "c0786220-3209-452f-bf42-a20bfbe3e4e8",
+      "content_hash": "306c01cd1714dfba..."
+    },
+    {
+      "chunk_id": "019e3157-4171-7a42-ae2d-960ed31a8a33",
+      "release_id": "c0786220-3209-452f-bf42-a20bfbe3e4e8",
+      "content_hash": "7ebfabad3aa0a2a1..."
+    },
+    {
+      "chunk_id": "019e3157-4171-7a42-ae2d-961dffdf045a",
+      "release_id": "c0786220-3209-452f-bf42-a20bfbe3e4e8",
+      "content_hash": "cc8a44dd4a03aec8..."
+    },
+    {
+      "chunk_id": "019e3157-4171-7a42-ae2d-96249a2416a4",
+      "release_id": "c0786220-3209-452f-bf42-a20bfbe3e4e8",
+      "content_hash": "29290aedddfe53e7..."
+    },
+    {
+      "chunk_id": "019e3157-4173-7363-8352-0eee1e3748b4",
+      "release_id": "c0786220-3209-452f-bf42-a20bfbe3e4e8",
+      "content_hash": "e39dcf8c35c1c22b..."
+    },
+    {
+      "chunk_id": "019e3157-4177-7e72-b4db-1746356d9671",
+      "release_id": "c0786220-3209-452f-bf42-a20bfbe3e4e8",
+      "content_hash": "6a21c772a5e850b0..."
+    },
+    {
+      "chunk_id": "019e3157-417f-73e0-a05f-63cf22719d09",
+      "release_id": "c0786220-3209-452f-bf42-a20bfbe3e4e8",
+      "content_hash": "c2e5e6a01c47bdbd..."
+    },
+    {
+      "chunk_id": "019e3157-417f-73e0-a05f-63de5aa7afa6",
+      "release_id": "c0786220-3209-452f-bf42-a20bfbe3e4e8",
+      "content_hash": "7ae614d3c142dbd1..."
+    },
+    {
+      "chunk_id": "019e3157-417f-73e0-a05f-63edb07ac661",
+      "release_id": "c0786220-3209-452f-bf42-a20bfbe3e4e8",
+      "content_hash": "3a78d0ba7406b579..."
+    },
+    {
+      "chunk_id": "019e3157-4181-71a2-a304-8034ea0c0775",
+      "release_id": "c0786220-3209-452f-bf42-a20bfbe3e4e8",
+      "content_hash": "224167b6cded7345..."
+    },
+    {
+      "chunk_id": "019e3157-4181-71a2-a304-804e94b7126e",
+      "release_id": "c0786220-3209-452f-bf42-a20bfbe3e4e8",
+      "content_hash": "16a4f9561c91dbd4..."
+    },
+    {
+      "chunk_id": "019e3157-4182-7d12-8888-9ca7965af6f8",
+      "release_id": "c0786220-3209-452f-bf42-a20bfbe3e4e8",
+      "content_hash": "88a5190940059ec9..."
+    },
+    {
+      "chunk_id": "019e3157-4182-7d12-8888-9cbef2e08325",
+      "release_id": "c0786220-3209-452f-bf42-a20bfbe3e4e8",
+      "content_hash": "247f675ef29bf3de..."
+    },
+    {
+      "chunk_id": "019e3157-4182-7d12-8888-9ccf5201686e",
+      "release_id": "c0786220-3209-452f-bf42-a20bfbe3e4e8",
+      "content_hash": "9ed71f3afe28bf89..."
+    },
+    {
+      "chunk_id": "019e3157-4182-7d12-8888-9cd78e5e25c2",
+      "release_id": "c0786220-3209-452f-bf42-a20bfbe3e4e8",
+      "content_hash": "4c2583e71b54e79b..."
+    },
+    {
+      "chunk_id": "019e3157-4182-7d12-8888-9ced52ba63a3",
+      "release_id": "c0786220-3209-452f-bf42-a20bfbe3e4e8",
+      "content_hash": "ca473318d827b392..."
+    },
+    {
+      "chunk_id": "019e3157-4182-7d12-8888-9cf7bd7755a4",
+      "release_id": "c0786220-3209-452f-bf42-a20bfbe3e4e8",
+      "content_hash": "cf0a95023f12bbfb..."
+    },
+    {
+      "chunk_id": "019e3157-4182-7d12-8888-9d00223fcf9c",
+      "release_id": "c0786220-3209-452f-bf42-a20bfbe3e4e8",
+      "content_hash": "4f02f2b95741b00c..."
+    },
+    {
+      "chunk_id": "019e3157-4183-7d50-b7c7-f922e8d76196",
+      "release_id": "c0786220-3209-452f-bf42-a20bfbe3e4e8",
+      "content_hash": "ed7b807be451622e..."
+    },
+    {
+      "chunk_id": "019e3157-4183-7d50-b7c7-f935e8b802da",
+      "release_id": "c0786220-3209-452f-bf42-a20bfbe3e4e8",
+      "content_hash": "9d459b8339eb6dd7..."
+    },
+    {
+      "chunk_id": "019e3157-4184-7900-b987-9044657b98d6",
+      "release_id": "c0786220-3209-452f-bf42-a20bfbe3e4e8",
+      "content_hash": "0fdc1e3c1d32d7d4..."
+    },
+    {
+      "chunk_id": "019e3157-4184-7900-b987-905719f73406",
+      "release_id": "c0786220-3209-452f-bf42-a20bfbe3e4e8",
+      "content_hash": "c19129e3b95d14a0..."
+    },
+    {
+      "chunk_id": "019e3157-4184-7900-b987-9066fa8ea36a",
+      "release_id": "c0786220-3209-452f-bf42-a20bfbe3e4e8",
+      "content_hash": "3a716a6078e79a2d..."
+    },
+    {
+      "chunk_id": "019e3157-4184-7900-b987-90776aa66372",
+      "release_id": "c0786220-3209-452f-bf42-a20bfbe3e4e8",
+      "content_hash": "30a0423b1ddb300d..."
+    },
+    {
+      "chunk_id": "019e3157-4184-7900-b987-9080ede55ff6",
+      "release_id": "c0786220-3209-452f-bf42-a20bfbe3e4e8",
+      "content_hash": "f594109ab05e75c5..."
+    },
+    {
+      "chunk_id": "019e3157-4184-7900-b987-9091bab03193",
+      "release_id": "c0786220-3209-452f-bf42-a20bfbe3e4e8",
+      "content_hash": "74cb8505ac257aa8..."
+    },
+    {
+      "chunk_id": "019e3157-4184-7900-b987-90a5cf2ef0d9",
+      "release_id": "c0786220-3209-452f-bf42-a20bfbe3e4e8",
+      "content_hash": "627569db743c3333..."
+    },
+    {
+      "chunk_id": "019e3157-4184-7900-b987-90b10b1f6fcb",
+      "release_id": "c0786220-3209-452f-bf42-a20bfbe3e4e8",
+      "content_hash": "061cfc396af245fe..."
+    },
+    {
+      "chunk_id": "019e3157-4188-7672-988a-b6bd680eb9aa",
+      "release_id": "c0786220-3209-452f-bf42-a20bfbe3e4e8",
+      "content_hash": "bde66c1f420606db..."
+    },
+    {
+      "chunk_id": "019e3157-4188-7672-988a-b6cc7ed56726",
+      "release_id": "c0786220-3209-452f-bf42-a20bfbe3e4e8",
+      "content_hash": "46405a553a8f6fd6..."
+    },
+    {
+      "chunk_id": "019e3157-4188-7672-988a-b6d30e9773cc",
+      "release_id": "c0786220-3209-452f-bf42-a20bfbe3e4e8",
+      "content_hash": "1d110617930a0b51..."
+    },
+    {
+      "chunk_id": "019e3157-4189-7d43-98ef-1f2fa0c6f94b",
+      "release_id": "c0786220-3209-452f-bf42-a20bfbe3e4e8",
+      "content_hash": "4639f9b50b40adb7..."
+    },
+    {
+      "chunk_id": "019e3157-4189-7d43-98ef-1f377e4252bb",
+      "release_id": "c0786220-3209-452f-bf42-a20bfbe3e4e8",
+      "content_hash": "26823363621c9262..."
+    },
+    {
+      "chunk_id": "019e3157-418a-7840-934c-290112f4c461",
+      "release_id": "c0786220-3209-452f-bf42-a20bfbe3e4e8",
+      "content_hash": "1e0af601c1a555ce..."
+    },
+    {
+      "chunk_id": "019e3157-418a-7840-934c-2913dbfc27d1",
+      "release_id": "c0786220-3209-452f-bf42-a20bfbe3e4e8",
+      "content_hash": "8f29fa43b28a10f3..."
+    },
+    {
+      "chunk_id": "019e3157-418b-7ad2-890f-c9d7da752bd1",
+      "release_id": "c0786220-3209-452f-bf42-a20bfbe3e4e8",
+      "content_hash": "1ed2165029742f00..."
+    },
+    {
+      "chunk_id": "019e3157-418f-7f52-814b-ec4e18691efd",
+      "release_id": "c0786220-3209-452f-bf42-a20bfbe3e4e8",
+      "content_hash": "5f94e9efc21ff856..."
+    },
+    {
+      "chunk_id": "019e3157-4195-7f50-beb9-344505cb6c15",
+      "release_id": "c0786220-3209-452f-bf42-a20bfbe3e4e8",
+      "content_hash": "7238f582e3f1a990..."
+    },
+    {
+      "chunk_id": "019e3157-4195-7f50-beb9-345966641122",
+      "release_id": "c0786220-3209-452f-bf42-a20bfbe3e4e8",
+      "content_hash": "35340b759c8c885c..."
+    },
+    {
+      "chunk_id": "019e3157-419d-74f0-a57b-c2603be5279e",
+      "release_id": "c0786220-3209-452f-bf42-a20bfbe3e4e8",
+      "content_hash": "249ba28b3af11a4f..."
+    },
+    {
+      "chunk_id": "019e3157-419d-74f0-a57b-c2791b1f77ba",
+      "release_id": "c0786220-3209-452f-bf42-a20bfbe3e4e8",
+      "content_hash": "6a455525bb2b906d..."
+    },
+    {
+      "chunk_id": "019e3157-419d-74f0-a57b-c28da62b139a",
+      "release_id": "c0786220-3209-452f-bf42-a20bfbe3e4e8",
+      "content_hash": "136cd38085b30720..."
+    }
+  ]
+}

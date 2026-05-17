@@ -1,0 +1,31 @@
+{
+  "seq": "0002",
+  "ts": "2026-05-16T15:11:02.511Z",
+  "method": "POST",
+  "path": "/api/projects/1/error_tracking/releases",
+  "query": {},
+  "headers": {
+    "authorization": "Bearer phx_mock_personal_api_key_for_repro",
+    "content-type": "application/json",
+    "user-agent": "posthog-cli",
+    "content-length": "363",
+    "accept": "*/*",
+    "host": "127.0.0.1:8000"
+  },
+  "content_length": 363,
+  "content_length_decoded": 363,
+  "parse": "json",
+  "body": {
+    "metadata": {
+      "git": {
+        "branch": "main",
+        "commit_id": "df0cd8c222d0ef7b18af33ab67c2a38683b0e1fa",
+        "repo_name": "posthog-contrib-campaign"
+      }
+    },
+    "hash_id": "8b92f47595713b02e3c8aaaf8231fb4206971fa0e510bd63f5890487abfedc5a5ef73fed619af61837456bfa9ea2dfb978d12866ba118faf9dc255688d5869bc",
+    "version": "df0cd8c222d0ef7b18af33ab67c2a38683b0e1fa",
+    "project": "posthog-contrib-campaign"
+  },
+  "body_encoded": false
+}
