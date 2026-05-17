@@ -104,6 +104,14 @@ needed past `npm install` + `playwright install`.
 Does install → start collector → prod build → next start → playwright capture →
 print key diagnostics → clean up child processes. Idempotent (safe to re-run).
 
+Pre-flights `:8000` and `:3000` and bails with a clear message if either is in
+use (so the repro can't silently run against the wrong server). To use other
+ports:
+
+```bash
+APP_PORT=3010 COLLECTOR_PORT=8010 ./repro.sh
+```
+
 ### Manual / step-by-step (for poking at intermediate state)
 
 ```bash

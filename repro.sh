@@ -27,6 +27,19 @@ APP_URL="http://127.0.0.1:${APP_PORT}"
 COLLECTOR_PID=""
 NEXT_PID=""
 
+preflight_port_free() {
+    local port="$1" name="$2"
+    if lsof -nP -iTCP:"$port" -sTCP:LISTEN >/dev/null 2>&1; then
+        local holder
+        holder=$(lsof -nP -iTCP:"$port" -sTCP:LISTEN -F c 2>/dev/null | awk -F'c' '/^c/{print $2; exit}')
+        echo "[repro.sh] ERROR: $name port :$port is already in use (process: ${holder:-unknown})." >&2
+        echo "  This would silently make the repro test against the wrong server." >&2
+        echo "  Either stop the other process, or rerun with overrides, e.g.:" >&2
+        echo "    APP_PORT=3010 COLLECTOR_PORT=8010 $0" >&2
+        exit 1
+    fi
+}
+
 cleanup() {
     local rc=$?
     if [[ -n "$NEXT_PID" ]]; then kill "$NEXT_PID" 2>/dev/null || true; fi
@@ -44,6 +57,10 @@ wait_for_port() {
     echo "[repro.sh] timeout waiting for $name on :$port" >&2
     exit 1
 }
+
+echo "[repro.sh] step 0/7 — pre-flight: verifying ports :$COLLECTOR_PORT and :$APP_PORT are free"
+preflight_port_free "$COLLECTOR_PORT" "mock-collector"
+preflight_port_free "$APP_PORT" "next start"
 
 echo "[repro.sh] step 1/7 — npm install"
 cd "$APP_DIR"
