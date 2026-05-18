@@ -3,6 +3,10 @@ nextjs-app/.next/
 nextjs-app/.turbo/
 nextjs-app/next-env.d.ts
 captured/raw/
+# Fresh outputs from capture-runtime.mjs — pristine reference versions are
+# committed as runtime_events_prod.json / runtime_events_dev.json.
+captured/runtime_events.json
+captured/runtime_network.json
 # Don't commit the mock-S3 upload bodies (they're the sourcemap binary blobs — huge).
 # We only keep the diagnostically interesting requests: release lookup/create,
 # bulk_start_upload (contains all chunk_ids), bulk_finish_upload.

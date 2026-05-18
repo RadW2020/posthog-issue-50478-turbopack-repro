@@ -1,15 +1,24 @@
-# Reproducible repro for PostHog issue #50478 (PR #58562)
+# Empirical investigation: PostHog issue #50478 / PR #58562
 
-End-to-end, deterministic reproduction of the symbolication-on-Turbopack flow
-that PR #58562 was trying to fix. Built in response to the maintainer's
-[request for a repro](https://github.com/PostHog/posthog/pull/58562#issuecomment-4472565865)
-("please do share the repro if you can — I set up the stack locally and
-intercepted `.capture()` in ~20 runs, chunk_id was always properly attached").
+> **What this is, and what it is not.** This is an *investigation* into
+> whether PR #58562 fixes the symbolication symptom JonasLaux reports in
+> #50478, not a reproduction of that symptom. **I was not able to reproduce
+> the original bug** (sourcemap symbol sets stuck at `LAST USED = -`) on the
+> stack the reporter describes. What I *can* show is the happy path, an
+> empirical demonstration that the PR's scheme allowlist isn't load-bearing
+> for that happy path, and a hunt for the "intermittent chunk_id pairing"
+> hypothesis I floated in
+> [a PR reply](https://github.com/PostHog/posthog/pull/58562#issuecomment-4467355191)
+> — which, after 1269 frames across 3 browser engines × 5 capture paths,
+> I cannot substantiate. The walk-back lives in the
+> [Hunt log](#hunt-log--did-the-intermittent-chunk_id-pairing-claim-hold-up) below.
 
-This repro confirms the maintainer's read: in the happy path, chunk_id **is**
-attached and the PR's `turbopack:///` scheme allowlist in
-`RawJSFrame::source_url()` is **not** load-bearing for symbolication. See
-TL;DR below for the mechanics.
+Built in response to the maintainer's
+[request for a repro](https://github.com/PostHog/posthog/pull/58562#issuecomment-4472565865).
+The honest answer to "please share the repro if you can" turns out to be:
+the bug doesn't reproduce in this stack — and the most invasive hunt I
+could design for the intermittence hypothesis came up empty across
+~212 captures (cat-ph's ~20 + my ~192).
 
 **Fastest path:** `./repro.sh` (Node 20+, no PostHog account or internet
 required past `npm install` and `playwright install`).
@@ -61,6 +70,37 @@ path**. Both before and after the patch, `RawJSFrame::get_ref()` returns
 proceeds through `ChunkIdFetcher::fetch`, which then resolves via the chunk_id
 record in Postgres — without ever touching the scheme check.
 
+This is also empirically verified at the cymbal layer: deserializing
+`captured/runtime_frame_prod.json` as a `RawJSFrame` and calling `get_ref()`
+under `master` (i.e., **without** the PR applied) returns
+`OrChunkId::Both`. The test that proves this:
+
+```rust
+// add to rust/cymbal/src/langs/js.rs's `mod test` and run:
+//   cargo test -p cymbal --lib langs::js::test::issue_50478_runtime_frame_takes_both_arm
+#[test]
+fn issue_50478_runtime_frame_takes_both_arm() {
+    let raw_captured = r#"{
+        "function": "fP",
+        "filename": "http://127.0.0.1:3000/_next/static/chunks/e15e8421aa49ab1a.js",
+        "chunk_id": "019e3157-418f-7f52-814b-ec4e18691efd",
+        "lineno": 1, "colno": 199128,
+        "platform": "web:javascript", "in_app": true
+    }"#;
+    let frame: super::RawJSFrame = serde_json::from_str(raw_captured).unwrap();
+    match frame.get_ref().unwrap() {
+        super::OrChunkId::Both { inner, id } => {
+            assert_eq!(inner.as_str(), "http://127.0.0.1:3000/_next/static/chunks/e15e8421aa49ab1a.js");
+            assert_eq!(id, "019e3157-418f-7f52-814b-ec4e18691efd");
+        }
+        _ => panic!("expected Both"),
+    }
+}
+```
+
+Runs green on master (`fix/cymbal-turbopack-source-urls`'s parent) with no
+other changes.
+
 The maintainer's read is correct. If real users still see symbol sets at
 `LAST USED = -` after this lands, the bug is somewhere other than the scheme
 check: a different code path emitting `turbopack:///` (sourcemap `sources`
@@ -103,6 +143,10 @@ needed past `npm install` + `playwright install`.
 
 Does install → start collector → prod build → next start → playwright capture →
 print key diagnostics → clean up child processes. Idempotent (safe to re-run).
+Step 7 prints the runtime frame and grep-confirms the chunk_id is present in
+both the built JS file and the mock-collector's upload payload — the same pair
+of checks the [diagnostic question](#the-diagnostic-question-mechanically)
+section below walks through manually against the committed pristine captures.
 
 Pre-flights `:8000` and `:3000` and bails with a clear message if either is in
 use (so the repro can't silently run against the wrong server). To use other
@@ -151,6 +195,12 @@ kill $NEXT_PID $COLLECTOR_PID
 
 ## The diagnostic question, mechanically
 
+The commands below target the **pristine captures committed to the repo**
+(`captured/runtime_frame_prod.json`, `captured/build/0003_*`). They produce the
+canonical numbers cited just below. For a fresh local run, `./repro.sh` step 7
+runs the equivalent automatically against the just-captured `captured/raw/`
+files and prints whether the pairing matches.
+
 ```bash
 # What chunk_ids did posthog-cli inject into the built JS?
 grep -E '_posthogChunkIds\[n\]=' nextjs-app/.next/static/chunks/*.js | head
@@ -194,19 +244,109 @@ the second half irrelevant in practice for this stack — `turbopack:///` URLs
 simply never reach cymbal as a frame `filename` with this version of the
 nextjs-config + cli + posthog-js triplet.
 
+## Pathology variant: what if `@posthog/nextjs-config` is not in the loop?
+
+To rule out "the bug only emerges when the build skips chunk_id injection," I
+re-ran the repro with a bare `next.config.js` — no `withPostHogConfig`, no
+`runAfterProductionCompile` hook firing, no `_posthogChunkIds` preamble
+injected into any built file. Steps (against a clean clone):
+
+```bash
+# replace nextjs-app/next.config.js with the bare two-line config:
+cat > nextjs-app/next.config.js <<'EOF'
+const nextConfig = { reactStrictMode: false, productionBrowserSourceMaps: true };
+module.exports = nextConfig;
+EOF
+rm -rf nextjs-app/.next captured/raw
+./repro.sh
+```
+
+Resulting top frame from `captured/runtime_events.json`:
+
+```json
+{
+  "platform": "web:javascript",
+  "filename": "http://127.0.0.1:3000/_next/static/chunks/e15e8421aa49ab1a.js",
+  "function": "fP",
+  "in_app": true,
+  "lineno": 1,
+  "colno": 198819
+  // no `chunk_id` field at all
+}
+```
+
+Two things to note:
+
+1. `filename` is **still** plain `http://`, even though Turbopack built it and
+   nothing on the PostHog side injected anything. `turbopack:///` does not
+   appear at this layer in this scenario either.
+2. `chunk_id` is absent (no injection happened to pair against). In cymbal,
+   `RawJSFrame::get_ref()` would take the `OrChunkId::Inner(url)` arm and fall
+   back to fetching the URL via `SourcemapProvider`. That path **never queries
+   `symbol_sets` in Postgres**, so any pre-existing symbol_set record would
+   stay at `LAST USED = -` — which is the exact symptom the reporter
+   describes.
+
+This is suggestive (not conclusive) of where the real bug lives: chunk_id
+absent or unpaired on the runtime frame, not a `turbopack:///` URL slipping
+through the scheme check.
+
+## Hunt log — did the "intermittent chunk_id pairing" claim hold up?
+
+In [the PR reply](https://github.com/PostHog/posthog/pull/58562#issuecomment-4467355191)
+I wrote, with more confidence than I should have, that
+*"SDK-side `_posthogChunkIds[new Error().stack]` pairing is intermittent
+under Turbopack — some runs attach `chunkId` to every frame, some leave
+them all `null`."* The maintainer reasonably asked for the repro of that
+behavior. I designed a multi-axis hunt to substantiate it and **could not**.
+Receipts:
+
+| Axis | Variants exercised | Notes |
+|---|---|---|
+| Browser engine | chromium, webkit, firefox | Three different stack-trace string formats (`at <url>`, `@<url>`, `func@<url>`). The SDK's parser handles all three. |
+| Capture path | `.captureException()` from React event handler, dynamically-imported chunk (`next/dynamic`), `window.onerror` via `ExceptionAutocapture`, `unhandledrejection` via `ExceptionAutocapture`, stress loop mixing sync / `setTimeout(0)` / `Promise.then` / `async`-`await` / `requestIdleCallback` | 5 distinct paths into the capture pipeline |
+| Volume | 192 distinct `$exception` events captured by this hunt | + ~20 cat-ph reports having tried independently ≈ **~212 total captures** |
+| Frames analyzed | **1,269** | Across multiple distinct chunk URLs |
+| Frames with `chunk_id` absent or `null` | **0** | Zero misses across every axis |
+
+The pairing turns out to be deterministic-by-design in this stack: the
+`posthog-cli`-injected IIFE runs as the top-level of a `<script>`-loaded
+chunk, so `new Error().stack` always contains only frames internal to that
+chunk file. The bottom-most frame's `filename` (which the SDK's `hi()`
+function takes as the map key) is always the chunk URL itself, and every
+exception frame thrown from inside that chunk has the same `filename`.
+There's no observed window for it to be intermittent.
+
+What does this mean? **The claim in my PR reply was unsupported and I'm
+walking it back here.** The hunt does not prove the bug doesn't exist for
+JonasLaux — it proves that the *specific mechanism I proposed* (intermittent
+SDK-side pairing under Turbopack) does not manifest in his reported stack
+as I can reproduce it.
+
 ## Open follow-up questions
 
-1. **Where does the reporter actually see `turbopack:///`?** The most plausible
-   candidates: (a) inside the sourcemap's own `sources` array (which cymbal
-   doesn't dispatch on); (b) a different SDK or older instrumentation;
-   (c) a build configuration that skips the `posthog-cli` injection step so
-   frames go without chunk_id, but the URL is *still* `http://` and only the
-   reqwest fallback fails.
-2. **Why do symbol sets stay at `LAST USED = -`?** This repro shows chunk-id
-   pairing is correct in the happy path, so the actual symptom must be
-   somewhere else — worth tracing on a real PostHog instance with this exact
-   stack, or asking the reporter for `network` HAR + a sample raw `$exception`
-   payload.
+1. **What is different about JonasLaux's setup?** The piece he explicitly
+   calls out is `fumadocs-mdx` (he mentions it as the reason he can't use
+   Webpack). That's the one element of his stack I have not put into this
+   repro. Plausible angles: a custom loader emitting frames with non-URL
+   filenames; a `fumadocs-mdx:collections` URI ever appearing as a frame
+   `filename` (which would, in fact, exercise PR #58562's allowlist, though
+   the allowlist would have to extend further to cover it).
+2. **Is the bug downstream of resolution?** The `LAST USED = -` symptom
+   would also emerge if a symbol_set record is uploaded but cymbal queries
+   it with a mismatched `team_id`, or if `bulk_finish_upload` races with
+   `bulk_start_upload` such that the record exists but is marked failed,
+   or if the .map blob is missing (S3 race / quota). None of these are
+   things this repro is built to surface — they'd need a real PostHog
+   instance.
+3. **Where, structurally, *can* `LAST USED = -` emerge in this repro?**
+   Two natural configurations, both via `OrChunkId::Inner(url)` →
+   `SourcemapProvider::fetch` fallback that never queries `symbol_sets`:
+   build without `@posthog/nextjs-config` (see [Pathology
+   variant](#pathology-variant-what-if-posthognextjs-config-is-not-in-the-loop)),
+   and `next dev` mode (where `runAfterProductionCompile` doesn't fire).
+   Neither matches JonasLaux's reported setup, but they show how the
+   symptom can emerge structurally.
 
 ## Caveats / scope of this repro
 
